@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Даниил Зверев — Gothic Designer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="loader-symbol">夜桜</div>
+    <p>loading dark bloom...</p>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="sakura-layer" id="sakuraLayer"></div>
+
+  <header class="hero" id="top">
+    <nav class="nav">
+      <a href="#top" class="logo">ДАНИИЛ ЗВЕРЕВ/ disainer</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+    </nav>
+
+    <div class="hero-content flicker">
+      <span class="tag">東京 • GOTH • GRUNGE • ALT</span>
+      <h1>ДАНИИЛ<br>ЗВЕРЕВ</h1>
+      <p>Портфолио дизайнера со своим взглядом на этот мир.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">Смотреть проекты</a>
+        <button class="btn ghost" id="moodBtn">Сменить настроение</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section reveal" id="about">
+      <p class="eyebrow">profile / 私</p>
+      <h2>Обо мне</h2>
+      <p>
+        Я дизайнер, который вдохновлен японским стилем, любит готические элементы и французские вайбы,
+	что так пекрасно смотрятся в мудбордах, сайтах, логотипах и постерах.
+	Люблю делать трехмерные сцены, персонажей и визуализацию.
+      </p>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <p class="eyebrow">skills / 技</p>
+      <h2>Я умею...</h2>
+      <div class="grid">
+        <article class="card">Figma</article>
+        <article class="card">Photoshop</article>
+        <article class="card">Blender</article>
+        <article class="card">Illustrator</article>
+        <article class="card">Animate</article>
+        <article class="card">Premier Pro</article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <p class="eyebrow">works / 作品</p>
+      <h2>Мои проектики</h2>
+      <div class="projects">
+        <article class="project">
+          <img src="img/work1.jpg" alt="Постер в японско-готическом стиле" />
+          <div>
+            <h3>#работка 1</h3>
+            <p>Гранжевый постер с японской типографикой и неоновым акцентом.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="img/work2.jpg" alt="Айдентика бренда" />
+          <div>
+            <h3>#работка 2</h3>
+            <p>Айдентика для альтернативного бренда: тёмная палитра, контраст, шум.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="img/work3.jpg" alt="UI концепт" />
+          <div>
+            <h3>#работка 3</h3>
+            <p>Концепт интерфейса с glassmorphism, сакурой и эффектом мерцания.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal contacts" id="contacts">
+      <p class="eyebrow">contact / 連絡</p>
+      <h2>Контакты</h2>
+      <p>Email: zverevdaniil123@mail.com</p>
+      <p>Telegram: @tktsaijou</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Нейросеть: ChatGPT — 11 минут</p>
+    <p>JS функционал: рабочее меню, смена темы, glow-курсор, прелоадер, падающие лепестки сакуры, анимация появления блоков при скролле</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
